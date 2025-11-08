@@ -1,4 +1,4 @@
-# Prototype Cookbook
+# ERA5 Severe Weather Event Environment Cookbook
 
 <img src="thumbnails/thumbnail.png" alt="thumbnail" width="300"/>
 
@@ -8,15 +8,15 @@
 
 _See the [Cookbook Contributor's Guide](https://projectpythia.org/cookbook-guide) for step-by-step instructions on how to create your new Cookbook and get it hosted on the [Pythia Cookbook Gallery](https://cookbooks.projectpythia.org)!_
 
-This Project Pythia Cookbook covers ... (replace `...` with the main subject of your cookbook ... e.g., _working with radar data in Python_)
+This Project Pythia Cookbook covers synoptic analyses of severe weather events using ERA5 data hosetd on the open access Google Cloud storage. One notebook will plot various popular synoptic fields at various levels (e.g. 500-hPa vorticity, 850-hPa winds, etc), and the other notebook will plot reanalysis soundings using Kyle Gillett's SounderPy package.
 
 ## Motivation
 
-(Add a few sentences stating why this cookbook will be useful. What skills will you, "the chef", gain once you have reached the end of the cookbook?)
+This cookbook is intended to be a one-stop-shop for everything needed to analyze a severe weather event in a synoptic setting. One will be able to provide a detailed and interactive visualization of a chosen severe weather event, and modeled soundings as well. 
 
 ## Authors
 
-[First Author](https://github.com/first-author1), [Second Author](https://github.com/second-author2), etc. _Acknowledge primary content authors here_
+[Alex Kramer](https://github.com/krameral)
 
 ### Contributors
 
@@ -28,13 +28,13 @@ This Project Pythia Cookbook covers ... (replace `...` with the main subject of 
 
 (State one or more sections that will comprise the notebook. E.g., _This cookbook is broken up into two main sections - "Foundations" and "Example Workflows."_ Then, describe each section below.)
 
-### Section 1 ( Replace with the title of this section, e.g. "Foundations" )
+### Section 1 ( ERA5 on Google Cloud )
 
-(Add content for this section, e.g., "The foundational content includes ... ")
+This section includes an overview of ERA5 reanalysis data hosted on Google cloud and how to remotely access and use the data for analysis.
 
-### Section 2 ( Replace with the title of this section, e.g. "Example workflows" )
+### Section 2 ( Synoptic Analysis Workflows )
 
-(Add content for this section, e.g., "Example workflows include ... ")
+Synoptic analysis workflows included are map views of parameters visualized in an interactive map using the `holoviews` and `geoviews` packages with help from `Panel`, along with point soundings rendered with the `SounderPy` package.
 
 ## Running the Notebooks
 

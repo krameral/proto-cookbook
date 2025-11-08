@@ -9,5 +9,5 @@ authors:
     affiliation: University at Albany (State University of New York) # optional
   - name: "Cookbook Template contributors" # use the 'name' field to acknowledge organizations
     website: "https://github.com/ProjectPythia/cookbook-template/graphs/contributors"
-title: "Cookbook Template"
-abstract: "A sample cookbook description."
+title: "ERA5 Severe Weather Event Viewer Cookbook"
+abstract: "Provides tools necessary for a synoptic analysis of a severe weather event. Contains 500-hPa vort, 850 low level jet, surface temp and dewpoint as well as CAPE plots."
