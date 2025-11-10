@@ -5,3 +5,21 @@ dependencies:
   - jupyterlab
   - mystmd
   - jupyterlab-myst
+packages: 
+import xarray as xr
+import pandas as pd
+import numpy as np
+from datetime import datetime as dt
+import metpy.calc as mpcalc
+import cartopy.crs as ccrs
+import cartopy.feature as cfeature
+import gcsfs
+import geoviews as gv
+import holoviews as hv
+from holoviews import opts
+import hvplot.xarray
+import panel as pn
+from datetime import timedelta
+from metpy.units import units
+import matplotlib.pyplot as plt
+import sounderpy as spy
