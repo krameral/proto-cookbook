@@ -1,4 +1,4 @@
-name: cookbook-dev
+name: ERA5_from_google_cloud
 channels:
   - conda-forge
 dependencies:
