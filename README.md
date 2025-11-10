@@ -1,4 +1,4 @@
-# ERA5 Severe Weather Event Environment Cookbook
+# ERA5 From Google Cloud
 
 <img src="thumbnails/thumbnail.png" alt="thumbnail" width="300"/>
 
@@ -8,11 +8,11 @@
 
 _See the [Cookbook Contributor's Guide](https://projectpythia.org/cookbook-guide) for step-by-step instructions on how to create your new Cookbook and get it hosted on the [Pythia Cookbook Gallery](https://cookbooks.projectpythia.org)!_
 
-This Project Pythia Cookbook covers synoptic analyses of severe weather events using ERA5 data hosetd on the open access Google Cloud storage. One notebook will plot various popular synoptic fields at various levels (e.g. 500-hPa vorticity, 850-hPa winds, etc), and the other notebook will plot reanalysis soundings using Kyle Gillett's SounderPy package.
+This Project Pythia Cookbook covers synoptic analyses of severe weather events using ERA5 data hosetd on the open access Google Cloud storage. One notebook will plot 500-hPa vorticity on an interactive plot, and the other notebook will plot reanalysis soundings using Kyle Gillett's SounderPy package.
 
 ## Motivation
 
-This cookbook is intended to be a one-stop-shop for everything needed to analyze a severe weather event in a synoptic setting. One will be able to provide a detailed and interactive visualization of a chosen severe weather event, and modeled soundings as well. 
+This cookbook is intended to be an example workflow of remotely accessing ERA5 reanalysis from Google Cloud. Examples given are intended to show the user how to access and use the ERA5 data to produce plots for analysis of the synoptic setup of a severe weather event. One can modify the examples to suit their needs. 
 
 ## Authors
 
@@ -26,15 +26,19 @@ This cookbook is intended to be a one-stop-shop for everything needed to analyze
 
 ## Structure
 
-(State one or more sections that will comprise the notebook. E.g., _This cookbook is broken up into two main sections - "Foundations" and "Example Workflows."_ Then, describe each section below.)
+This cookbook is broken up into three sections: Overview of ERA5 on Google Cloud, Maps from ERA5, and Soundings from ERA5
 
 ### Section 1 ( ERA5 on Google Cloud )
 
 This section includes an overview of ERA5 reanalysis data hosted on Google cloud and how to remotely access and use the data for analysis.
 
-### Section 2 ( Synoptic Analysis Workflows )
+### Section 2 ( Maps from ERA5 )
 
-Synoptic analysis workflows included are map views of parameters visualized in an interactive map using the `holoviews` and `geoviews` packages with help from `Panel`, along with point soundings rendered with the `SounderPy` package.
+Example workflow to plot a popoular variable used in the synoptic analysis of severe weather events: 500-hPa vorticity, which is visualized in an interactive map using the `holoviews` and `geoviews` packages with help from `Panel`,and can be stepped through time.
+
+### Section 3 (Soundings from ERA5)
+
+Example workflow of plotting a custom sounding from a chosen point and time using Kyle Gillett's SounderPy package, and comparison of ERA5 soundings to observed soundings.
 
 ## Running the Notebooks
 
