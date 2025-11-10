@@ -3,7 +3,7 @@ version: 1
 extends:
   - https://raw.githubusercontent.com/projectpythia/pythia-config/main/pythia.yml
 project:
-  title: Prototype Project Repo
+  title: ERA5 From Google Cloud
   github: https://github.com/projectpythia/cookbook-template
   authors:
     - name: Alex Kramer
@@ -13,9 +13,12 @@ project:
     - title: Preamble
       children:
         - file: notebooks/how-to-cite.md
-    - title: Introduction
+    - title: ERA5 Interactive Plots
       children:
-        - file: notebooks/notebook-template.ipynb
+        - file: notebooks/maps_from_era5.ipynb
+    - title: ERA5 Soundings Using SounderPy
+      children:
+        - file: notebooks/Soundings_from_era5.ipynb
   jupyter:
       binder:
         repo: projectpythia/cookbook-template
